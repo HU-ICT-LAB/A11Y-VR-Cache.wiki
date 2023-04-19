@@ -1,3 +1,7 @@
+# Inleiding
+
+Dit document beschrijft het onderzoek dat is gedaan om het project tot een geschikt einde te brengen.
+
 # Onderzoeksvraag
 
 De primaire onderzoeksvraag is als volgt: hoe kan VR toegankelijk worden gemaakt voor mensen met een visuele beperking?
