@@ -66,6 +66,6 @@ Deze code werkte echter niet; de VR-bril liep helemaal vast en de applicatie moe
 
 Aangezien de guardian boundary niet kon worden uitgelezen, hebben wij besloten om een eigen grens te implementeren. Deze zal geluid en trilling afgeven als deze bijna geraakt wordt. Hiermee is het doel bereikt om de slechtziende gebruiker te waarschuwen als zij de grens naderen.
 
-## Virtuele ruimte
+# Virtuele ruimte
 
 De virtuele ruimte kan worden bijgesteld door de meta knop ingedrukt te houden. De VR-ruimte wordt dan op de standaard camarapositie ingesteld, relatief gezien ten opzichte van waar je op dat moment naar kijkt en waar je staat. Een voorbeeld: stel je staat in het midden van een kamer en je drukt de metaknop in, dan zal de VR-ruimte starten in het midden van de ruimte. De richting waarnaar gekeken wordt, bepaald de rotatie van de VR-ruimte.
