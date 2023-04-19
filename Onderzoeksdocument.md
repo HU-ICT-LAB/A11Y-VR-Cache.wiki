@@ -43,4 +43,4 @@ sceneEl.addEventListener("enter-vr", async () => {
 });
 ```
 
-Deze code werkte echter niet; de VR-bril liep helemaal vast. Ook is nog geprobeerd om niet op het event `enter-vr` te wachten, maar dit gaf hetzelfde resultaat. Blijkbaar is het niet mogelijk om de geometry uit te lezen via WebVR op de Oculus Quest 2.
+Deze code werkte echter niet; de VR-bril liep helemaal vast en de applicatie moest afgesloten worden. Ook is nog geprobeerd om niet op het event `enter-vr` te wachten, maar dit gaf hetzelfde resultaat: de bril liep helemaal vast en de applicatie moest afgesloten worden. Blijkbaar is het niet mogelijk om de geometry uit te lezen via WebVR op de Oculus Quest 2.
