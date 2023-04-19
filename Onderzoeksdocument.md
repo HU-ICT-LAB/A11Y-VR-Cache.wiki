@@ -1,4 +1,17 @@
-## Guardian boundary
+# Onderzoeksvraag
+
+De primaire onderzoeksvraag is als volgt: hoe kan VR toegankelijk worden gemaakt voor mensen met een visuele beperking?
+
+## Deelvragen
+### Hoe kunnen mensen met een visuele beperking veilig door VR lopen?
+
+Door 'borders' te plaaan de rand van het speelveld, kunnen we de controller laten trillen als de speler het speelveld dreigt te verlaten.
+
+### Hoe kunnen mensen met een visuele beperking het beste met objecten interacteren?
+
+Geluid is het belangrijkste component om informatie met de speler te communiceren. Dit in combinatie met het vibreren van de controller biedt de fijnste ervaring voor de speler. 
+
+# Guardian boundary
 
 Een belangrijk onderdeel van de applicatie is het hebben van een grens van de VR-ruimte die de slechtziende gebruiker waarschuwt als deze deze grens bereikt.
 
@@ -6,13 +19,13 @@ Allereerst hebben wij gekeken naar het geschikt maken van de Guardian boundary v
 
 De volgende manieren zijn geprobeerd:
 
-###  `sceneEl.systems.webxr.sessionReferenceSpaceType`
+##  `sceneEl.systems.webxr.sessionReferenceSpaceType`
 
 Volgens de [documentatie](https://aframe.io/docs/1.3.0/components/webxr.html#properties2_bounded_floor) zou de guardian boundary uitgelezen moeten kunnen worden met de property `sceneEl.systems.webxr.sessionReferenceSpaceType`. Echter, bij het maken van een experiment om dit te testen kregen wij `undefined` als waarde terug. Ook `sceneEl.systems['tracked-controls-webxr'].referenceSpace` gaf een lege waarde terug.
 
 Concluderend kunnen wij derhalve stellen dat het op dit moment niet mogelijk is om de guardian boundaries via deze methode te bemachtigen.
 
-### WebVR
+## WebVR
 
 Volgens de documentatie kan je ook direct WebVR uitlezen. Wij hebben dit geprobeerd met de volgende code:
 
