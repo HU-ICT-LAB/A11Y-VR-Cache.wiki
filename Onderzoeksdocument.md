@@ -1,6 +1,8 @@
 ## Guardian boundary
 
-Een belangrijk onderdeel van de applicatie is het hebben van een grens van de VR-ruimte die de slechtziende gebruiker waarschuwt als deze deze grens bereikt. Allereerst hebben wij gekeken naar het geschikt maken van de Guardian boundary voor slechtzienden. Er zijn meerdere manieren geprobeerd om de Guardian boundary uit te lezen, maar dit is niet gelukt.
+Een belangrijk onderdeel van de applicatie is het hebben van een grens van de VR-ruimte die de slechtziende gebruiker waarschuwt als deze deze grens bereikt.
+
+Allereerst hebben wij gekeken naar het geschikt maken van de Guardian boundary voor slechtzienden. Er zijn meerdere manieren geprobeerd om de Guardian boundary uit te lezen, maar dit is niet gelukt.
 
 De volgende manieren zijn geprobeerd:
 
@@ -44,3 +46,5 @@ sceneEl.addEventListener("enter-vr", async () => {
 ```
 
 Deze code werkte echter niet; de VR-bril liep helemaal vast en de applicatie moest afgesloten worden. Ook is nog geprobeerd om niet op het event `enter-vr` te wachten, maar dit gaf hetzelfde resultaat: de bril liep helemaal vast en de applicatie moest afgesloten worden. Blijkbaar is het niet mogelijk om de geometry uit te lezen via WebVR op de Oculus Quest 2.
+
+Aangezien de guardian boundary niet kon worden uitgelezen, hebben wij besloten om een eigen grens te implementeren. Deze zal geluid en trilling afgeven als deze bijna geraakt wordt. Hiermee is het doel bereikt om de slechtziende gebruiker te waarschuwen als zij de grens naderen.
