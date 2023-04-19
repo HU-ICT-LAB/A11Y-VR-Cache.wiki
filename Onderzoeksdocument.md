@@ -1,0 +1,46 @@
+## Guardian boundary
+
+Een belangrijk onderdeel van de applicatie is het hebben van een grens van de VR-ruimte die de slechtziende gebruiker waarschuwt als deze deze grens bereikt. Allereerst hebben wij gekeken naar het geschikt maken van de Guardian boundary voor slechtzienden. Er zijn meerdere manieren geprobeerd om de Guardian boundary uit te lezen, maar dit is niet gelukt.
+
+De volgende manieren zijn geprobeerd:
+
+###  `sceneEl.systems.webxr.sessionReferenceSpaceType`
+
+Volgens de [documentatie](https://aframe.io/docs/1.3.0/components/webxr.html#properties2_bounded_floor) zou de guardian boundary uitgelezen moeten kunnen worden met de property `sceneEl.systems.webxr.sessionReferenceSpaceType`. Echter, bij het maken van een experiment om dit te testen kregen wij `undefined` als waarde terug. Ook `sceneEl.systems['tracked-controls-webxr'].referenceSpace` gaf een lege waarde terug.
+
+Concluderend kunnen wij derhalve stellen dat het op dit moment niet mogelijk is om de guardian boundaries via deze methode te bemachtigen.
+
+### WebVR
+
+Volgens de documentatie kan je ook direct WebVR uitlezen. Wij hebben dit geprobeerd met de volgende code:
+
+```javascript
+const sceneEl = document.querySelector("a-scene");
+sceneEl.addEventListener("enter-vr", async () => {
+  if (!sceneEl.is("vr-mode")) {
+    return;
+  }
+
+  const xrSession = sceneEl.xr.getSession();
+  if (!xrSession) {
+    console.error("Failed to get XR session");
+    return;
+  }
+
+  try {
+    const referenceSpace = await xrSession.requestReferenceSpace("bounded-floor");
+    const geometry = referenceSpace.boundsGeometry;
+
+    if (geometry) {
+      console.log("Guardian boundary points:", geometry);
+      // Process the boundary points as needed
+    } else {
+      console.error("Failed to get guardian boundaries");
+    }
+  } catch (err) {
+    console.error("Error requesting reference space:", err);
+  }
+});
+```
+
+Deze code werkte echter niet; de VR-bril liep helemaal vast. Ook is nog geprobeerd om niet op het event `enter-vr` te wachten, maar dit gaf hetzelfde resultaat. Blijkbaar is het niet mogelijk om de geometry uit te lezen via WebVR op de Oculus Quest 2.
