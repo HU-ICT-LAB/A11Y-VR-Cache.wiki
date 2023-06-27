@@ -12,11 +12,11 @@ Versienummer: 1.0.0
 Het doel is om mensen met een visuele beperking toch de indruk te kunnen geven van VR en op een andere manier een immersie te kunnen bieden aan slechtziende mensen
 
 Belangrijkste kenmerken: 
-•	Een handmatige border die graat trillen als je te dichtbij komt die (ongeveer) 1 op 1 staat met de ruimte waarin we spelen
-•	Een tracker die bijhoudt hoever de speler daadwerkelijk van de border is
-•	Objecten waarmee de blinde mensen kunnen interacteren
-•	2 versies waar tussen de slechtziende mensen kunnen switchen een met trillengen om een object weer te geven en een doormiddel van geluid
-•	Beacons waardoor blinden mensen weten waar ze naar toe zouden moeten lopen
+* 	Een handmatige border die graat trillen als je te dichtbij komt die (ongeveer) 1 op 1 staat met de ruimte waarin we spelen
+* 	Een tracker die bijhoudt hoever de speler daadwerkelijk van de border is
+*	Objecten waarmee de blinde mensen kunnen interacteren
+* 	2 versies waar tussen de slechtziende mensen kunnen switchen een met trillengen om een object weer te geven en een doormiddel van geluid
+* 	Beacons waardoor blinden mensen weten waar ze naar toe zouden moeten lopen
 
 ## Technische Specificaties
 
