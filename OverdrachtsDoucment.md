@@ -33,9 +33,9 @@ Wij hebben onze lagen als volgt ingedeeld:
 * 	Assets
 * 	Components
 * * 	Environment: in deze map kun je alle assets vinden en los de border want die behoort tot het volledige environment
-* * * 	World: in deze map staan alle assets die ook in de wereld te zien zijn hier maken wij ook alle assets als een nieuwe file (component) aan en 
+* *  	World: in deze map staan alle assets die ook in de wereld te zien zijn hier maken wij ook alle assets als een nieuwe file (component) aan en 
          maken gebruik van encapsulation om er voor te zorgen dat assets niks met andere assets te maken hebben
-* * * 	Player: in deze map kun je de player files vinden die de controller aansturen en zo het spel speelbaar maken
+* * 	Player: in deze map kun je de player files vinden die de controller aansturen en zo het spel speelbaar maken
 * * 	Utils: in deze map kun je functies vinden die zijn gemaakt voor de start scherm en uitleg en timer die in het spel zit die niets te maken hebben 
         met assets
 * 	Scenes: in deze laag kun je de html files vinden die het spel in laden
