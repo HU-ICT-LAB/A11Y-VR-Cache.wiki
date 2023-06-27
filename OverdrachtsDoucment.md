@@ -83,15 +83,18 @@ Om het product te gebruiken moet je de volgende stappen gebruiken:
 ## Onderhoud en Hoe verder
 
  Er zijn nog wat bekende problemen zo  kan de headset nog wel is vervelend doen met het inspawnen en ben je even bezig met het weer goed krijgen van de wereld. Verder is de VR-bril ook hardnekkig in het behouden van browser data en als je een nieuwe github pages released wil deze nog wel eens de oude versie behouden en moet je echt alle browser data verwijderen om de juiste in te laden
+
 Er zitten een aantal code smells in deze code:
 * 	Er zitten stukjes dode code in
 * 	Er zitten dependencies in die niet meer helemaal gebruikt worden
 * 	Ook zouden sommigen benaming beter en consistenter kunnen
 * 	En zouden sommigen functies met wat meer tijd iets netter uitgetypt kunnen worden zodat er iets meer onderhoudbaarheid en uitbreidbaarheid mogelijk is
+
 Known bugs:
 * 	Er zit een bug in dat als je de joystick gebruikt(wat niet de bedoeling is voor dit project) dat de wereld vast loopt
 * 	De wereld wilt soms ook nog wel is vast lopen als je niks geks doet
 * 	De wereld is nu vervelend gestretched omdat we niet met dynamische input hebben gewerkt voor de borders dus om de kamer fitting te maken met de borders hebben we de room een beetje raar gestretched
+
 Hoe verder:
 In de laatste sprint hebben we nog het een en ander aan feedback gekregen wat er beter kan aan dit spel om het nog meer accessible te maken hier volgt een lijstje waar nog wel wat aan gedaan kan worden:
 * 	Een synthesized geluid voor als je om hoog of naar beneden wijst waardoor als je naar beneden wijst de synthesiser een laag geluid afspeelt en de hoger je wijst een hoger geluid afspeelt
@@ -100,6 +103,7 @@ In de laatste sprint hebben we nog het een en ander aan feedback gekregen wat er
 * 	Mocht er een update komen in aframe waarbij de roomscaling wel uitgelezen kan worden maak hier dan gebruik van ipv de handmatige border en zet de trilling dan daarop
 * 	Kijk of er meer mogelijk is met het framework tree.js
 *       Kijk of er een mogelijkheid is om een accessible optie menu te maken waar de blinden mensen zelf hun opties kunnen invullen* 	Kijk of collide werkent kan maken zodat in plaats van een tracker de border ook af gaat als de speler er echt tegen aan loopt
+
 ## Decharge
 Licentie overeenkomst:
 Deze licentieovereenkomst wordt gesloten tussen Niels Hoogeboom, Astra Hedvat, Julie Gunning,  Pepijn van Leeuwen en Alex Jongman. Deze Overeenkomst regelt het gebruik van het softwareproduct genaamd Accessible-VR Escape Room door de Licentienemer.
