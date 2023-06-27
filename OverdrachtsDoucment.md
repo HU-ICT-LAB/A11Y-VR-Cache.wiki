@@ -51,6 +51,7 @@ Installatiehandleiding
 * 	Open de terminal van je IDE
 * 	Zorg dat je in de root folder zit
 * 	Type npm install en wacht tot alle dependencies zijn geinstalleerd
+
 Gebruikershandleiding
 Om het product te gebruiken moet je de volgende stappen gebruiken:
 1. 	Voor de desktop:
