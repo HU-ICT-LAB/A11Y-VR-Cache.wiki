@@ -39,6 +39,7 @@ Wij hebben onze lagen als volgt ingedeeld:
 * * 	Utils: in deze map kun je functies vinden die zijn gemaakt voor de start scherm en uitleg en timer die in het spel zit die niets te maken hebben 
         met assets
 * 	Scenes: in deze laag kun je de html files vinden die het spel in laden
+
 Deployment stappen plan:
 * 	Zet de nieuw gemaakte code op de review branch
 * 	Als alles is getest en werkend is zet het op de main branch
