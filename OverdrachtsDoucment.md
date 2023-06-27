@@ -53,6 +53,7 @@ Installatiehandleiding
 * 	Type npm install en wacht tot alle dependencies zijn geinstalleerd
 
 Gebruikershandleiding
+
 Om het product te gebruiken moet je de volgende stappen gebruiken:
 1. 	Voor de desktop:
       a.	Type in je terminal npm run dev of ga naar de github pages link op de github
