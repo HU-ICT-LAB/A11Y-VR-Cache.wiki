@@ -23,11 +23,9 @@ Technologieën en frameworks:
 * aframe-haptics-components
 * aframe-extras
 
-
 Vereisten: 
 * Een Meta Quest VR-bril om het spel goed te testen
 * Redelijke computer met nieuwste versie browser om assets op pc in te laden
-
 
 ## Architectuur
 
@@ -104,9 +102,9 @@ In de laatste sprint hebben we feedback gekregen van onze opdrachtgever en testp
 * 	Een extra laag complexiteit in het spel. Dit hebben wij niet meer toegevoegd omdat wij vooral bezig zijn geweest met de technologieën.
 * 	Als het spel complexer wordt gemaakt is het een optie om hints toe te voegen die de speler in de juiste richting stuurt.
 * 	Mocht er een update komen in A-Frame waarbij de roomscaling wel uitgelezen kan worden, maak hier dan gebruik van in plaats van de handmatige border en zet de trilling dan daarop.
-* 	Kijk of er meer mogelijk is met het framework tree.js
+* 	Kijk of er meer mogelijk is met het framework three.js
 * 	Een menu met toegankelijkheidsopties toevoegen waarin spelers hun ervaring nog meer kunnen personaliseren.
-* 	Kijk of collide werkend kan maken zodat in plaats van een tracker de border ook af gaat als de speler er echt tegen aan loopt <<<<<kan iemand deze even beter verwoorden
+* 	De border collision verbeteren: op dit moment worden er 16 beacons gebruikt die de afstand tussen de beacon en de speler berekenen en bij een bepaalde waarde een trilling afgeven. Dit is niet extreem nauwkeurig: er zijn situaties te bedenken dat de border nu gaat trillen terwijl de speler nog niet over de border heen is. Beter zou zijn om _collision detection_ te hebben die daadwerkelijk afgaat als de speler de border raakt. Wellicht is [`a-frame-physics-extras`](https://wmurphyrd.github.io/aframe-physics-extras/) een geschikt component hiervoor.
 
 
 ## Decharge
