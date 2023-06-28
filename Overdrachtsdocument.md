@@ -4,7 +4,7 @@ Dit document beschrijft de overdracht van het softwareproduct Accessible VR-Esca
 ## Overzicht van het Softwareproduct
 Vanuit de samenwerking tussen Stichting Accessibility en het HU Inspiratie-Lab hebben we de opdracht gekregen om een VR-spel te ontwikkelen die gespeeld kan worden door mensen met een visuele beperking. Het doel van deze opdracht is om kennis omtrent toegankelijkheid van VR te vergroten.
 
-Belangrijkste kenmerken: 
+Belangrijkste kenmerken van de applicatie: 
 * Een border die de controller laat trillen als de speler te dichtbij komt. De border staat ongeveer 1:1 met de ruimte waarin wordt gespeeld. 
 * Objecten waarmee de speler kan interacteren.
 * Twee versies waartussen de speler kan switchen: één met trillingen om een object weer te geven en één doormiddel van geluid.
@@ -48,7 +48,7 @@ src/
 ```        
 
 ## Deployment
-Er wordt gebruik gemaakt van GitHub Pages om spel te hosten: https://hu-ict-lab.github.io/A11Y-VR-Cache/
+Er wordt gebruik gemaakt van GitHub Pages om ons spel te hosten: https://hu-ict-lab.github.io/A11Y-VR-Cache/
 
 Voor elke nieuwe feature wordt er een nieuwe branch aangemaakt. Als deze feature klaar is, wordt de code aan de hand van een pull request op de review branch gezet. Als dit is getest, wordt het op de master branch gezet. De master branch wordt gepublished naar GitHub Pages.
 
@@ -60,14 +60,13 @@ Voor elke nieuwe feature wordt er een nieuwe branch aangemaakt. Als deze feature
 * 	Open de code in een IDE naar keuze die Javascript en HTML ondersteunt
 * 	Open de terminal van je IDE
 * 	Zorg dat je in de root folder zit
-* 	Type npm install en wacht tot alle dependencies zijn geïnstalleerd
+* 	Type ```npm install``` en wacht tot alle dependencies zijn geïnstalleerd
 
 
 ## Gebruikershandleiding
 ### Voor desktop:
 Het spel is zo geprogrammeerd dat het alleen werkt met de Meta Quest controller. Als je het spel op de computer wilt spelen of testen, zul je de 
-uitgecommente code ```<!-- <a-cursor raycaster="objects: .interactable"></a-cursor> -->``` in game.html terug moeten zetten en moet je EventListeners 
-die luisteren naar specifieke controller events moeten herschrijven naar 'click' events.
+uitgecommente code ```<!-- <a-cursor raycaster="objects: .interactable"></a-cursor> -->``` in game.html terug moeten zetten. Ook zitten er EventListeners in de code die luisteren naar specifieke controllerevents, zoals 'abuttonup'. Deze moeten veranderd worden naar 'click'.
  
 * Type in je terminal ```npm run dev``` of ga naar de GitHub Pages link op de GitHub
 * Op de index.html zie je twee knoppen: 'uitleg' en 'start game'. Als je op uitleg drukt wordt de uitleg voorgelezen. Als je op start game drukt, gaat de applicatie naar game.html en begint het spel.
@@ -107,7 +106,7 @@ In de laatste sprint hebben we feedback gekregen van onze opdrachtgever en testp
 * 	Mocht er een update komen in A-Frame waarbij de roomscaling wel uitgelezen kan worden, maak hier dan gebruik van in plaats van de handmatige border en zet de trilling dan daarop.
 * 	Kijk of er meer mogelijk is met het framework tree.js
 * 	Een menu met toegankelijkheidsopties toevoegen waarin spelers hun ervaring nog meer kunnen personaliseren.
-* 	Kijk of collide werkend kan maken zodat in plaats van een tracker de border ook af gaat als de speler er echt tegen aan loopt
+* 	Kijk of collide werkend kan maken zodat in plaats van een tracker de border ook af gaat als de speler er echt tegen aan loopt <<<<<kan iemand deze even beter verwoorden
 
 
 ## Decharge
@@ -129,8 +128,4 @@ Licentiegever
 [Contactgegevens]
 
 Licentienemer:
-
-
-***
-
-***
+[Naam licentienemer]
