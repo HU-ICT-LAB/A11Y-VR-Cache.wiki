@@ -115,12 +115,12 @@ Licentie overeenkomst:
 Deze licentieovereenkomst wordt gesloten tussen Niels Hoogeboom, Astra Hedvat, Julie Gunning,  Pepijn van Leeuwen en Alex Jongman. Deze Overeenkomst regelt het gebruik van het softwareproduct genaamd Accessible-VR Escaperoom door de Licentienemer.
 
 1.	Licentieverlening
-* *  De Licentieverlener verleent de Licentienemer hierbij een niet-exclusieve, niet-overdraagbare licentie om de Software te gebruiken in overeenstemming met de voorwaarden en beperkingen van deze Overeenkomst.
-* *  De Licentienemer mag de Software gebruiken om er verder op uit te bouwen en zo een mooier product neer te kunnen zetten dan dat er al staat
+* De Licentieverlener verleent de Licentienemer hierbij een niet-exclusieve, niet-overdraagbare licentie om de Software te gebruiken in overeenstemming met de voorwaarden en beperkingen van deze Overeenkomst.
+* De Licentienemer mag de Software gebruiken om er verder op uit te bouwen en zo een mooier product neer te kunnen zetten dan dat er al staat
 2.	Intellectuele Eigendomsrechten 
-* *  De Licentiegever behoudt alle intellectuele eigendomsrechten op de Software. De Licentienemer erkent dat deze Overeenkomst geen enkel eigendomsrecht op de Software aan hem/haar overdraagt.
+* De Licentiegever behoudt alle intellectuele eigendomsrechten op de Software. De Licentienemer erkent dat deze Overeenkomst geen enkel eigendomsrecht op de Software aan hem/haar overdraagt.
 3.	Aansprakelijkheid
-* *  De Licentiegever is niet aansprakelijk voor enige directe, indirecte, incidentele, bijzondere of gevolgschade die voortvloeit uit het gebruik van de Software.
+* De Licentiegever is niet aansprakelijk voor enige directe, indirecte, incidentele, bijzondere of gevolgschade die voortvloeit uit het gebruik van de Software.
 Door het gebruik van de Software verklaart de Licentienemer dat hij/zij deze Overeenkomst heeft gelezen, begrepen en ermee akkoord gaat.
 
 Licentiegever
