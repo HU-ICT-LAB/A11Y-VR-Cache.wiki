@@ -13,7 +13,7 @@ Belangrijkste kenmerken van de applicatie:
 
 ## Technische Specificaties
 
-Programmeertaal(en):
+Programmeertalen:
 * Javascript
 * HTML
 * CSS
