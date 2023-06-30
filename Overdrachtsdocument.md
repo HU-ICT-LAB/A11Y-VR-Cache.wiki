@@ -19,9 +19,11 @@ Programmeertalen:
 * CSS
 
 Technologieën en frameworks: 
-* A-Frame
-* aframe-haptics-components
-* aframe-extras
+* Vite (v. 4.2.0)
+* A-Frame (v. 1.4.0)
+* aframe-haptics-components (v 1.6.3)
+* aframe-extras (v. 7.0.0)
+* node.js (v 8.5.0)
 
 Vereisten: 
 * Een Meta Quest VR-bril om het spel goed te testen
