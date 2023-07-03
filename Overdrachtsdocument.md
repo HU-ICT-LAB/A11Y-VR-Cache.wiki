@@ -45,7 +45,11 @@ src/
 |   |   ├── player/    A-Frame componenten voor de controller en de camerapositie                    
 |   ├── utils/         Functies voor het start-, gameoverscherm en de timer                 
 ├── scenes/            HTML files die het spel inladen
-```        
+```     
+In de map assets staan alle modellen en geluiden die de componenten vorm geven. Alles wat in de 3d models mag komen te staan zijn mappen met daarin texture en scene.gltf files. Geluid mogen alleen geluid files zijn.
+
+In de folder components/environment/world. Kun je alle files vinden die objecten neer zetten in de wereld. Hierbij wordt gebruik gemaakt van encapsulation want alle files hebben een single responsibiltity. Zo staat er een component Bed.js die zich alleen bezig houdt met wat het bed moet hebben zodat hier duidelijk mee geïnteracteerd kan worden.
+   
 
 ## Deployment
 Er wordt gebruik gemaakt van GitHub Pages om ons spel te hosten: https://hu-ict-lab.github.io/A11Y-VR-Cache/
